@@ -1,87 +1,112 @@
-# 💎 The Small Business Edit
+# 💎 Small Business Essentials
 
-### EDITION 001 / THE CREATIVE EDITS
+### BUNDLE 001 / THE ESSENTIALS
 
-*5 GitHub resources every small business owner should know.*
+*Curated by Rebecca Orlov, founder of Epic Playdate.*
 
-Running a small business means wearing a lot of hats. What if technology could take a few of those hats off your head?
-
-Here are five resources worth exploring.
+Five thoughtfully selected GitHub resources to help small business owners communicate, organize, market and grow their businesses.
 
 ---
 
 ## 01. Handy
 
-**For getting your thoughts out faster.**
+**COMMUNICATE**
 
-Turn your voice into written text with an open-source dictation app that works offline.
+An open-source, offline dictation application.
 
-Use it for emails, brainstorming, proposals and capturing ideas.
+**Why:** Spend less time typing and more time thinking.
 
-**Experience level:** Beginner
+**How:** Dictate emails, proposals, creative briefs and ideas.
+
+**Level:** Beginner  
+**Cost:** Free
 
 [Explore Handy](https://github.com/cjpais/Handy)
 
+---
+
 ## 02. Meetily
 
-**For remembering the important stuff.**
+**CAPTURE**
 
-An AI meeting assistant that transcribes conversations and helps organize meeting information.
+AI-assisted meeting transcription and note-taking.
 
-Use it for client calls, team meetings and capturing decisions. Always get appropriate recording consent.
+**Why:** Keep track of important conversations, decisions and ideas.
 
-**Experience level:** Beginner to intermediate
+**How:** Capture client calls and team meetings, with appropriate recording consent.
+
+**Level:** Beginner to intermediate  
+**Cost:** Open-source version available
 
 [Explore Meetily](https://github.com/Zackriya-Solutions/meetily)
 
+---
+
 ## 03. Humanizer
 
-**For writing that sounds more human.**
+**WRITE**
 
-A reusable AI skill that identifies common patterns in AI-generated writing and helps improve them.
+A reusable AI skill for improving AI-generated writing.
 
-Use it for website copy, newsletters, social posts and business communications.
+**Why:** Your business deserves a distinctive, authentic voice.
 
-**Experience level:** Beginner to intermediate, with a compatible AI tool
+**How:** Refine newsletters, website copy, emails and social content.
+
+**Level:** Beginner to intermediate  
+**Cost:** Free skill; AI platform costs may apply
 
 [Explore Humanizer](https://github.com/blader/humanizer)
 
+---
+
 ## 04. Marketing Skills
 
-**For becoming more strategic about marketing.**
+**GROW**
 
-A collection of AI agent skills for marketing research, campaign development and execution.
+A collection of specialized AI marketing skills.
 
-Explore ways to support your marketing workflows without starting from scratch.
+**Why:** Bring more intelligence and structure into your marketing practice.
 
-**Experience level:** Intermediate. Requires compatible tools and integrations.
+**How:** Support campaigns, competitor research, SEO and content strategy.
+
+**Level:** Intermediate  
+**Cost:** Free to explore; additional services may have costs
 
 [Explore Marketing Skills](https://github.com/hyperfx-ai/marketing-skills)
 
+---
+
 ## 05. Ghost
 
-**For owning your audience.**
+**PUBLISH**
 
-An independent publishing platform for websites, newsletters and paid memberships.
+An independent publishing platform for websites, newsletters and memberships.
 
-Use it to build a direct relationship with your customers and community.
+**Why:** Build a direct relationship with your audience.
 
-**Experience level:** Beginner with managed hosting; advanced if self-hosted.
+**How:** Publish insights, share business updates and develop your community.
+
+**Level:** Beginner with managed hosting; advanced for self-hosting  
+**Cost:** Open-source software; hosting costs may apply
 
 [Explore Ghost](https://github.com/TryGhost/Ghost)
 
 ---
 
-## A note from Rebecca
+## Better together.
 
-You don't need to become a developer to benefit from GitHub. Start with curiosity, explore what's possible and introduce technology where it genuinely supports your business.
+Communicate → Capture → Write → Grow → Publish
 
-Start with one resource. Build from there.
+Five complementary capabilities for building a more connected, intentional business workflow.
+
+Start with what you need most. Build from there.
+
+These are curated discoveries, not independently tested endorsements. Some resources require installation or compatible AI platforms.
 
 ---
 
-These are curated discoveries, not independently tested product endorsements. Some require installation, integrations or paid services.
+Human-led. Taste-driven. Without exception.
 
-[← Back to The Creative Edits](./README.md)
+[← Back to The Essentials](./README.md)
 
-[Rebecca Orlov · Epic Playdate](https://epicplaydate.co)
+[EPIC PLAYDATE](https://epicplaydate.co) · [AI AS CRAFT](https://aiascraft.com)
