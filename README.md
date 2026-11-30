@@ -10,15 +10,16 @@ These are handpicked combinations of GitHub resources for founders, marketers, d
 
 Five resources per bundle. Thoughtfully selected with purpose.
 
+
 ## Explore The Essentials
 
-| Bundle | Discover |
-|---|---|
-| 001 | [Small Business Essentials](./small-business-edit.md) |
-| 002 | AI & GitHub Beginner Essentials · Coming soon |
-| 003 | Designer Essentials · Coming soon |
-| 004 | Solo Founder Essentials · Coming soon |
-| 005 | Content Creator Essentials · Coming soon |
+| Bundle | Discover | Designed for |
+|---|---|---|
+| 001 | [Small Business Essentials](./small-business-edit.md) | Small business owners |
+| 002 | [AI & GitHub Beginner Essentials](./beginner-essentials.md) | Curious beginners |
+| 003 | [Designer Essentials](./designer-essentials.md) | Designers & creative directors |
+| 004 | [Solo Founder Essentials](./solo-founder-essentials.md) | Independent founders |
+| 005 | [Content Creator Essentials](./content-creator-essentials.md) | Creators & storytellers |
 
 ---
 
