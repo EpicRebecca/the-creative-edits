@@ -1,26 +1,27 @@
-# ✳ The Creative Edits
+# 💎 The Essentials
 
-*An editorial series by Rebecca Orlov, founder of Epic Playdate.*
+*Creatively curated bundles for your specific needs.*
 
-GitHub isn't just for developers. It's a treasure trove of resources for creative minds, business owners and curious people.
+Curated by Rebecca Orlov, founder of Epic Playdate.
 
-The Creative Edits brings together thoughtfully selected resources, organized around what you actually want to accomplish.
+As a generalist, I know there are countless ways to approach a project, build an experience or solve a business challenge.
 
-## Explore the Edits
+These are handpicked combinations of GitHub resources for founders, marketers, designers, content creators and curious AI builders.
 
-| Edition | Guide |
+Five resources per bundle. Thoughtfully selected with purpose.
+
+## Explore The Essentials
+
+| Bundle | Discover |
 |---|---|
-| 001 | [The Small Business Edit](./small-business-edit.md) |
-| 002 | GitHub for Beginners · Coming soon |
-| 003 | The Designer's Edit · Coming soon |
-| 004 | The One-Person Business · Coming soon |
-| 005 | The Content Creator's Edit · Coming soon |
-| 006 | The Non-Technical Builder · Coming soon |
-| 007 | The Subscription Edit · Coming soon |
-| 008 | The Signal Spotter · Coming soon |
+| 001 | [Small Business Essentials](./small-business-edit.md) |
+| 002 | AI & GitHub Beginner Essentials · Coming soon |
+| 003 | Designer Essentials · Coming soon |
+| 004 | Solo Founder Essentials · Coming soon |
+| 005 | Content Creator Essentials · Coming soon |
 
 ---
 
 Human-led. Taste-driven. Without exception.
 
-[Rebecca Orlov · Epic Playdate](https://epicplaydate.co)
+[EPIC PLAYDATE](https://epicplaydate.co) · [AI AS CRAFT](https://aiascraft.com)
